@@ -1,8 +1,8 @@
 {
- "stamp": "2026-11-22",
- "built": "22 November 2026",
- "books": 19630,
+ "stamp": "2026-12-04",
+ "built": "4 December 2026",
+ "books": 19655,
  "zip": "catalogue.zip",
- "bytes": 4843712,
- "sha256": "963f88f69e2b33839fb7211532dafcb21ae3732b6b57d8ca31e63cff856e1e31"
+ "bytes": 4849861,
+ "sha256": "549a7f7211accb34aa6b0731588f1e218eb8a8b94fecd9c94130620d04bdad72"
 }
